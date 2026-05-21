@@ -118,7 +118,6 @@ void ClearList(SeqList *L) {
 
 // 主函数
 int main() {
-    // 解决Windows控制台中文乱码（关键！）
     system("chcp 65001 > nul");
 
     SeqList L;
